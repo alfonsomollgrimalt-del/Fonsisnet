@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Parte Prueba</string>
+    <string name="subtitle_auto_draft">Borrador automático local · App de prueba</string>
+    <string name="action_new_parte">Nuevo parte</string>
+
+    <string name="sec_1_fotos">Fotos (%1$d)</string>
+    <string name="btn_take_photo">Hacer foto</string>
+    <string name="btn_pick_photos">Elegir</string>
+    <string name="empty_photos_hint">Añade fotos de prueba primero</string>
+    <string name="cd_photo_thumb">Miniatura de foto</string>
+    <string name="cd_remove_photo">Quitar foto</string>
+
+    <string name="sec_2_ubicacion">Ubicación (privada)</string>
+    <string name="ubicacion_privada_note">Solo para abrir Maps. Nunca sale en el parte compartido.</string>
+    <string name="label_ubicacion_msg">Mensaje del taller con enlace Maps</string>
+    <string name="hint_ubicacion_msg">Pega aquí https://maps.app.goo.gl/...</string>
+    <string name="btn_paste">Pegar</string>
+    <string name="btn_open_maps">Abrir Maps</string>
+    <string name="toast_clipboard_empty">Portapapeles vacío</string>
+    <string name="toast_invalid_maps_link">No hay enlace de Maps válido</string>
+
+    <string name="sec_3_cliente">Cliente de prueba y horas</string>
+    <string name="label_cliente">Cliente de prueba</string>
+    <string name="hint_cliente">Ej. Taller Prueba S.L.</string>
+    <string name="label_numero">Número</string>
+    <string name="hint_numero">PRU-01</string>
+    <string name="label_tecnico">Técnico</string>
+    <string name="hint_tecnico">Técnico 1</string>
+    <string name="label_horas">Horas</string>
+    <string name="cd_minus_half_hour">Restar media hora</string>
+    <string name="cd_plus_half_hour">Sumar media hora</string>
+
+    <string name="sec_4_trabajo">Trabajo y materiales</string>
+    <string name="label_trabajo">Trabajo realizado</string>
+    <string name="hint_trabajo">Ej. Revisión y ajuste de prueba</string>
+    <string name="label_materiales_chip">Materiales frecuentes (1 toque)</string>
+    <string name="label_otro_material">Otro material (opcional)</string>
+
+    <string name="sec_5_km">Kilómetros y viaje GPS</string>
+    <string name="label_km_ida">Ida (km)</string>
+    <string name="label_km_ida_vuelta">Ida y vuelta (km)</string>
+    <string name="gps_active_banner">GPS activo: sigue contando con pantalla apagada o Maps delante</string>
+    <string name="btn_start_gps">Empezar viaje (GPS)</string>
+    <string name="btn_stop_gps">Terminar viaje (GPS)</string>
+    <string name="toast_gps_permission_needed">Permiso de ubicación necesario para medir km</string>
+    <string name="gps_notif_channel">Viaje GPS (Parte Prueba)</string>
+    <string name="gps_notif_title">Parte Prueba · Viaje GPS activo</string>
+    <string name="gps_notif_text">Distancia ida: %1$s km</string>
+    <string name="gps_notif_stop">Terminar</string>
+
+    <string name="sec_6_firma">Firma (opcional)</string>
+    <string name="signature_placeholder">Firme aquí con el dedo (opcional)</string>
+    <string name="btn_clear_signature">Borrar firma</string>
+
+    <string name="sec_7_enviar">Enviar</string>
+    <string name="btn_send_whatsapp">Enviar a WhatsApp</string>
+    <string name="send_whatsapp_note">Imagen del parte + fotos + texto (solo salen los km, nunca la ubicación)</string>
+    <string name="chooser_whatsapp">Enviar parte por WhatsApp</string>
+
+    <string name="dialog_reset_title">Nuevo parte</string>
+    <string name="dialog_reset_body">¿Borrar el borrador actual (fotos, texto, km y firma)?</string>
+    <string name="dialog_reset_confirm">Borrar todo</string>
+    <string name="dialog_cancel">Cancelar</string>
+    <string name="dialog_close">Cerrar</string>
+</resources>

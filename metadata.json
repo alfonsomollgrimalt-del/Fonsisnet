@@ -1,0 +1,6 @@
+{
+  "name": "Parte Prueba",
+  "description": "App de prueba en español para crear partes de trabajo con una mano: fotos, ubicación privada en Maps, km por GPS en segundo plano, firma y envío a WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
